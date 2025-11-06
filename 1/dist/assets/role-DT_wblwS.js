@@ -1,0 +1,1 @@
+import{a0 as o,c as a,o as n,Q as t}from"./index-CFRy9dcA.js";const c={},r={class:"app-container role-container"};function s(l,e){return n(),a("div",r,[...e[0]||(e[0]=[t("h1",null,"Role Management",-1)])])}const d=o(c,[["render",s],["__scopeId","data-v-1b57ac67"]]);export{d as default};
